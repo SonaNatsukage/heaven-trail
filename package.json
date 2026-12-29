@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:characters": "node scripts/build-character-lab.mjs",
+    "prebuild": "npm run build:characters"
   },
   "dependencies": {
     "react": "^19.2.8",
