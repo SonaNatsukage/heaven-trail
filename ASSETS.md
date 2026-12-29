@@ -42,3 +42,20 @@ public/images/adv/yu-seated.png に、ユーザー提供の d9bcb25c-a2b8-43f3-9
 `public/images/adv/yu-seated-v2.png`: 元のゆうの座り絵を image_gen で透過・右端補完。生成指示は docs/art/yu-seated-v2-prompt.txt。元画像と旧立ち絵は保存。
 
 `public/audio/trial/*.wav`: Gemini TTSによるAI生成キャラクターボイス。ゆう=Achernar、まひる=Sulafat、ゆめ=Kore。台詞は `src/trial-data.js`、声の設計は `docs/voice-audition.json`、生成処理は `scripts/generate-trial-voices.mjs`、生成済みのモデル名・声名・ハッシュは同フォルダーの `manifest.json`。現時点で2/23本、残りは無料枠回復待ち。ゲーム内音声設定にAI生成の表記あり。
+
+## 6人の画風改定（2026-12-29）
+
+今回のユーザー添付 `1-貼り付けた画像-1.jpg` を画風参照に、内蔵image_genで透過PNGを生成した。画像1は画風、既存人物画像は同一人物性の参照。画像2〜7はZetaのユーザー作成設定・状況例の参照で、絵の生成には使用していない。外部画像の検索や取得は行っていない。
+
+| 現行画像 | 生成原本のファイル名 | 備考 |
+| --- | --- | --- |
+| public/images/adv/god.png | exec-be350fec-8921-4968-a0f5-01b702d247bc.png | 旧人物の画風改定 |
+| public/images/adv/mahiru.png | exec-adfb085d-8f48-4dbf-a369-7cfd40b78111.png | 旧人物の画風改定 |
+| public/images/adv/yu-seated-v3.png | exec-19c900f3-63da-449b-b25e-7bd33caed358.png | 座位を維持 |
+| public/images/adv/yoru.png | exec-a60eac27-e781-4830-b1c9-c63171dc35e8.png | 旧人物の画風改定 |
+| public/images/adv/yume.png | exec-39f59151-1e15-4b81-a574-8319d2a7083c.png | 座位を維持 |
+| public/images/adv/asa.png | exec-7cdcd826-d098-4af0-975b-d9ab5aa731f8.png | 新規人物案 |
+
+全6枚は1024×1536、RGBA、アルファチャンネルあり。原本はCodexの生成画像フォルダーに保持し、加工せずプロジェクトへコピーした。生成プロンプトは `docs/art/2026-12/`。旧版のかみさま・まひる・よる・ゆめはGit履歴から復元可能。ゆう旧版は比較用にファイルも保持し、現行の2つの会話エンジンは `yu-seated-v3.png` を参照する。
+
+`public/images/characters/yume/normal.png` はユーザー指定により削除。初期素材の来歴を示す本書冒頭の表は過去の記録であり、現行ファイルの参照ではない。Zetaページへの画像アップロードは行っていない。
